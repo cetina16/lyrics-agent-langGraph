@@ -1,0 +1,7 @@
+pandas
+numpy
+typing-extensions
+langgraph
+sentence-transformers
+faiss-cpu
+pyarrow  
